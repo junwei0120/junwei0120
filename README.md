@@ -114,32 +114,6 @@ Visit my portfolio to learn more about my background, technical skills, projects
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=junwei0120&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
 </p>
 
-## 📌 Popular Repositories
-
-<p align="center">
-  <a href="https://github.com/junwei0120/Personal-Portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=junwei0120&repo=Personal-Portfolio&theme=tokyonight&hide_border=true" alt="Personal Portfolio repository">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/junwei0120?tab=repositories">
-    <img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories">
-  </a>
-</p>
-
-## 📈 Contributions in the Last Year
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=junwei0120&theme=tokyonight" alt="GitHub contribution summary">
-</p>
-
-## 📊 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=junwei0120&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph">
-</p>
-
 ## 📫 Connect With Me
 
 - 🌐 **Portfolio:** [personal-portfolio-junwei0120.vercel.app](https://personal-portfolio-junwei0120.vercel.app/)
